@@ -1,0 +1,6 @@
+[submodule "usd-addons"]
+	path = usd-addons
+	url = https://github.com/BZaldua/usd-addons
+[submodule "usd-ams-api"]
+	path = usd-ams-api
+	url = https://github.com/BZaldua/usd-ams-api
